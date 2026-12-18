@@ -11,6 +11,18 @@ covered modifications when the license requires it.
 The core `trailmix`, `beat-salad`, `key-lime`, and `sampler-platter` crates do
 not depend on Symphonia.
 
+## Embedded key reranker weights
+
+`key-lime` embeds `crates/key-lime/models/key-reranker-v1.f32` when the default
+`reranker` feature is enabled. The file stores 21,528 float32 parameters
+(86,112 bytes) for the labels-only `seed 1729` checkpoint described in
+[arXiv:2611.02408](https://arxiv.org/abs/2611.02408).
+
+- SHA-256: `3ff726768198d2bd18e2bf75b6b64310ff7982c796c411e378ee9766ec3a066b`
+- Training data: public FMAKv2 labels-only training split (disjoint from the
+  sealed 1,000-track FMAKv2 holdout, with no external model teacher targets).
+- Weight license: dual-licensed under `MIT OR Apache-2.0`, matching `key-lime`.
+
 ## Model benchmarks
 
 Model-based benchmark scripts under `benchmarks/baselines` run external tools

@@ -4,7 +4,12 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Chroma-based musical key estimation with an optional embedded transformer reranker"
+readme = "README.md"
+keywords = ["audio", "musical-key", "chroma", "mir", "dsp"]
+categories = ["multimedia::audio", "algorithms"]
 
 [features]
 default = ["reranker"]

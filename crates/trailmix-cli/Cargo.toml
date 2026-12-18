@@ -4,12 +4,21 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Single-binary CLI for local tempo, beat, musical key, and waveform audio analysis"
+readme = "README.md"
+keywords = ["audio", "cli", "bpm", "musical-key", "mir"]
+categories = ["multimedia::audio", "command-line-utilities"]
+
+[features]
+default = ["reranker"]
+reranker = ["trailmix/reranker", "trailmix-codecs/reranker"]
 
 [dependencies]
 serde_json = "1"
-trailmix = { path = "../trailmix" }
-trailmix-codecs = { version = "0.1.0", path = "../trailmix-codecs", features = ["common-codecs"] }
+trailmix = { version = "0.1.0", path = "../trailmix", default-features = false }
+trailmix-codecs = { version = "0.1.0", path = "../trailmix-codecs", default-features = false, features = ["common-codecs"] }
 
 [lints]
 workspace = true

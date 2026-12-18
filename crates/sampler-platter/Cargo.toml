@@ -4,7 +4,12 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Compact min, max, RMS, and spectral-centroid waveform overviews from mono PCM"
+readme = "README.md"
+keywords = ["audio", "waveform", "dsp", "pcm", "mir"]
+categories = ["multimedia::audio", "algorithms"]
 
 [dependencies]
 serde.workspace = true
