@@ -4,10 +4,16 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Feature-gated Symphonia audio file decoding adapters for trailmix"
+readme = "README.md"
+keywords = ["audio", "codecs", "symphonia", "mir", "decoding"]
+categories = ["multimedia::audio", "multimedia::encoding"]
 
 [features]
-default = []
+default = ["reranker"]
+reranker = ["trailmix/reranker"]
 common-codecs = ["aiff", "flac", "mp3", "mp4", "wav"]
 aiff = ["symphonia/aiff", "symphonia/pcm"]
 flac = ["symphonia/flac"]
@@ -17,7 +23,7 @@ wav = ["symphonia/pcm", "symphonia/wav"]
 
 [dependencies]
 symphonia = { version = "0.6.0", default-features = false }
-trailmix = { path = "../trailmix" }
+trailmix = { version = "0.1.0", path = "../trailmix", default-features = false }
 
 [lints]
 workspace = true

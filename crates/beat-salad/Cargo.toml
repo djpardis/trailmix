@@ -4,7 +4,12 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Deterministic tempo, beat, and tempo-segment analysis for mono PCM audio"
+readme = "README.md"
+keywords = ["audio", "bpm", "tempo", "beat-tracking", "dsp"]
+categories = ["multimedia::audio", "algorithms"]
 
 [dependencies]
 serde.workspace = true

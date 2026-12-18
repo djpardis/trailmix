@@ -4,16 +4,21 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
 rust-version.workspace = true
+description = "Local tempo, beat, musical key, and waveform analysis for mono PCM audio"
+readme = "README.md"
+keywords = ["audio", "mir", "tempo", "musical-key", "waveform"]
+categories = ["multimedia::audio", "algorithms"]
 
 [features]
 default = ["reranker"]
 reranker = ["key-lime/reranker"]
 
 [dependencies]
-beat-salad = { path = "../beat-salad" }
-key-lime = { path = "../key-lime", default-features = false }
-sampler-platter = { path = "../sampler-platter" }
+beat-salad = { version = "0.1.0", path = "../beat-salad" }
+key-lime = { version = "0.1.0", path = "../key-lime", default-features = false }
+sampler-platter = { version = "0.1.0", path = "../sampler-platter" }
 serde.workspace = true
 
 [dev-dependencies]
